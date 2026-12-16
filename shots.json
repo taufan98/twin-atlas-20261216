@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "query": "?shot=cover" },
+  { "name": "02-atlas.jpg", "query": "?shot=start" },
+  { "name": "03-oasis.jpg", "query": "?shot=oasis" },
+  { "name": "04-complete.jpg", "query": "?shot=complete" }
+]
